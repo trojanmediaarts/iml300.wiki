@@ -184,6 +184,8 @@ Bad - </ > Ugly
 - Tim Berners Lee
 - SOME HTML Tutorial Reading
 
+-----
+
 #### Week 2: September 1
 HTML 101
 
