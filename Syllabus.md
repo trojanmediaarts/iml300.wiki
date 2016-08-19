@@ -1,16 +1,3 @@
-Reading and Writing the Web
-====
-
----
-
-University of Southern California, [Media Arts and Practice](http://map.usc.edu/)  
-Fall 2016  
-Thursday ## - ##  
-Professor: Dr. Rhazes Spell  
-Office Hours:  
-
----
-
 Title: USC-IML 300
 Author: Rhazes Spell
 Base Header Level: 1
@@ -105,7 +92,7 @@ Use Storm to avoid the server infrastructure issues (cover this in 310 lightly a
 
 The course will be divided into 3, approximately 5 week, modules.  Module 1, Introduction to HTML and CSS and Module 2, Introduction to Procedural Thinking through Javascript build on one another for the final module in which you will be building a mini-website.
 
-Each class session will consist of a lecture and a workshop. Lectures will typically discuss the previous reading assignment (when applicable) and introduce new theory and techniques. The workshop will typically give you hands-on experience with the new ideas presented in the lecture. Typically the workshops will either directly dove-tail into the homework assignent or provide you with basic skills that will be expanded through the homework assignment. Given the limited amount of class face-time you will be required to spend time outside of class supplementing your in class training.
+Each class session will consist of a lecture and a workshop. Lectures will typically discuss the previous reading assignment (when applicable) and introduce new theory and techniques. The workshop will typically give you hands-on experience with the new ideas presented in the lecture. Typically the workshops will either directly dove-tail into the homework assignment or provide you with basic skills that will be expanded through the homework assignment. Given the limited amount of class face-time you will be required to spend time outside of class supplementing your in class training.
 
 
 #### Module 1: Introduction to HTML and CSS (August 25 - September 22)
@@ -175,23 +162,37 @@ Project Presentation
 
 ### Grading
 
-Attendance & Participation — 20
+#### Attendance & Participation (20%)
+Attendance in the class is mandatory. If you are unable to attend class please notify in advance and we can make alternative arrangements if necessary. This is an interactive class, not a lecture! As such it is important that you be present (physically and mentally) in class. You will get much more from the class by coming to class prepared and prepared to contribute to the discussion by asking questions, posing solutions and providing insightful critiques.
 
-Workshops — 40
-	WS1a Home Page
-	WS1b Final Home Page
-	WS 2
-	WS 3
-	WS 4
+#### Workshops (40%)
 
-Final Project — 40
-	Project Plan 15
-	Wireframe 10
-	Design Research 15
-	Visual Design	15
-	User Experience / Information Design 15
-	Gestalt	30
-	
+There will be several 5 workshop assignments. Typically these assignments will begin in class during the hands-on tutorial session. You will have to complete these assignments outside of class. The purpose of the in class session is to get you started and to address any initial questions that you have.
+
+#### Final Project (40%)
+
+For the final project you will be conceptualizing, planning, designing and building a small website. In this project the process is as important as the final product. The project timeline is organized with a series of assessed stages to encourage you to follow a good design process. We will be working on the final project and critiquing milestone deliverables in class.
+
+### Tools
+
+The tools that we will be using in class are notated below. Alternative tools are also listed by type if you would like to use something different. 
+
+#### Editors
+
+* [Brackets](http://brackets.io) __used in class__   
+* [Atom](http://atom.io)
+* [Sublime](http://sublimetext.com)
+
+#### Browsers
+
+* [Chrome](https://www.google.com/chrome/browser/desktop/index.html) __used in class__
+* [Safari](https://support.apple.com/downloads/safari)
+* [Firefox](https://www.mozilla.org/en-US/firefox/new/)
+
+#### File Transfer
+
+* [Cyberduck](http://cyberduck.io) Mac
+* [Filezilla](https://filezilla-project.org/) WIN
 
 ### Policies
 #### Fair Use and Citation Guidelines
@@ -239,4 +240,3 @@ assignments, software tutorials, project assets, parameters and upload
 instructions, peer review processes and open source alternatives to
 professional-level software used in the IML curriculum. Further details are
 available on the course wiki.
-
