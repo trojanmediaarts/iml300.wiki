@@ -147,7 +147,7 @@ Note I may make changes to the content of the class during the semester to impro
 
 
 
-### Module 1: Introduction to HTML and CSS 
+### MODULE 1: HTML & CSS 
 
 ### Week 1 (8/25): Course Intro, What is the web? 
 * Review course
