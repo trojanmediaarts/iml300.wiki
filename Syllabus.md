@@ -5,34 +5,17 @@ Base Header Level: 1
 IML 300: Reading and Writing the Web
 ===
 
-### University of Southern California, Media Arts and Practice 
+### University of Southern California
+### Media Arts and Practice 
 
-_Fall 2016 _   
+_Fall 2016_     
 _2 units_  
 _Thursdays, August 25 - December 1, 1:00 - 2:50 PM_  
 _SCI L105_  
   
-Professor: _Dr. Rhazes Spell_
-Email: rspell {at} usc {dot} edu 
-Office Hours:
-
-
-### Goals 
-
-At the end of this course you will:
-
-* Know modern web authoring technologies and concepts (HTML5, CSS3, DOM and Javascript)
-* Understand the web as a medium for different types of discourse ( information, persuasion, engagement, expression)
-* Have a critical eye for effective web design
-
-### Objectives
-
-You will accomplish these goals through lectures and exercises covering the following objectives:
-
-* Creating semantic web content with standards compliant styling
-* Critiquing and curating a collection web design exemplars
-* Building interactive web components
-* Conceptualizing, planning and building a small web site.
+__Professor:__ _Dr. Rhazes Spell_  
+__Email:__ rspell {at} usc {dot} edu   
+__Office Hours:__    
 
 
 
@@ -44,7 +27,26 @@ In this introductory course we will take a hands-on, workshop style approach to 
 
 
 
-### Grading
+#### Goals 
+
+At the end of this course you will:
+
+* Know modern web authoring technologies and concepts (HTML5, CSS3, DOM and Javascript)
+* Understand the web as a medium for different types of discourse ( information, persuasion, engagement, expression)
+* Have a critical eye for effective web design
+
+#### Objectives
+
+You will accomplish these goals through lectures and exercises covering the following objectives:
+
+* Creating semantic web content with standards compliant styling
+* Critiquing and curating a collection web design exemplars
+* Building interactive web components
+* Conceptualizing, planning and building a small web site.
+
+
+
+## Grading
 
 #### Attendance & Participation (20%)
 Attendance in the class is mandatory. If you are unable to attend class please notify in advance and we can make alternative arrangements if necessary. This is an interactive class, not a lecture! As such it is important that you be present (physically and mentally) in class. You will get much more from the class by coming to class prepared and prepared to contribute to the discussion by asking questions, posing solutions and providing insightful critiques.
@@ -57,14 +59,17 @@ There will be several 5 workshop assignments. Typically these assignments will b
 
 For the final project you will be conceptualizing, planning, designing and building a small website. In this project the process is as important as the final product. The project timeline is organized with a series of assessed stages to encourage you to follow a good design process. We will be working on the final project and critiquing milestone deliverables in class.
 
+
+
+
+## Policies
+
 ### Late Handins
 
 Late assignments are not acceptable without prior consent from the instructor. Late assignments will be docked one letter grade per day. Assignments that are more than 3 days late will not be accepted and will not receive credit.
 
 
-
-### Policies
-#### Fair Use and Citation Guidelines
+### Fair Use and Citation Guidelines
 
 We assert that all of our course work is covered under the Doctrine of Fair
 Use. In order to make this claim, however, all projects will need to include
@@ -75,7 +80,7 @@ appropriate to your project. The style we use is APA 5th edition and you may
 refer to these guidelines: [APA](http://owl.english.purdue.edu/owl/resource/560/01/) http://owl.english.purdue.edu/owl/resource/560/01/.
 
 
-#### Statement on Academic Integrity
+### Statement on Academic Integrity
 
 USC seeks to maintain an optimal learning environment. General principles
 of academic honesty include the concept of respect for the intellectual
@@ -90,7 +95,7 @@ academic dishonesty. The Review process can be found at:
 
 [Student Judicial Affairs and Community Standards](http://www.usc.edu/student-affairs/SJACS/) http://www.usc.edu/student-affairs/SJACS/
 
-#### Statement for Students with Disabilities
+### Statement for Students with Disabilities
 
 Any student requesting academic accommodations based on a disability is
 required to register with Disability Services and Programs (DSP) each
@@ -99,7 +104,7 @@ obtained from DSP. Please be sure the letter is delivered to me (or to TA) as
 early in the semester as possible. DSP is located in STU 301 and is open
 8:30 a.m.–5:00 p.m., Monday through Friday.
 
-#### Emergency Plan
+### Emergency Plan
 
 In the event that classes cannot convene at the university, all IML courses
 will continue via distance education. Specifically, the IML portal and course
@@ -111,13 +116,15 @@ professional-level software used in the IML curriculum. Further details are
 available on the course wiki.
 
 
-## Schedule Overview
+## Schedule 
+
+###Overview
 
 The course will be divided into 3, approximately 5 week, modules.  Module 1, Introduction to HTML and CSS and Module 2, Introduction to Procedural Thinking through Javascript build on one another for the final module in which you will be building a mini-website.
 
 Each class session will consist of a lecture and a workshop. Lectures will typically discuss the previous reading assignment (when applicable) and introduce new theory and techniques. The workshop will typically give you hands-on experience with the new ideas presented in the lecture. Typically the workshops will either directly dove-tail into the homework assignment or provide you with basic skills that will be expanded through the homework assignment. Given the limited amount of class face-time you will be required to spend time outside of class supplementing your in class training.
 
-## Weekly Schedule
+### Weekly Schedule
 Note I may make changes to the content of the class during the semester to improve your learning experience. Therefore, you should always reference the most recent schedule details on the course wiki for assignment expectations and lecture subjects.    
 
 
@@ -140,9 +147,10 @@ Note I may make changes to the content of the class during the semester to impro
 
 
 
-### Module 1: Introduction to HTML and CSS (August 25 - September 22)
+### Module 1: Introduction to HTML and CSS 
+#### (August 25 - September 22)
 
-#### Week 1: Course Intro, What is the web?, August 25
+#### Week 1 (8/25): Course Intro, What is the web? 
 * Review course
 * What exactly is a URL
 * Dissecting web pages
