@@ -148,9 +148,8 @@ Note I may make changes to the content of the class during the semester to impro
 
 
 ### Module 1: Introduction to HTML and CSS 
-#### (August 25 - September 22)
 
-#### Week 1 (8/25): Course Intro, What is the web? 
+### Week 1 (8/25): Course Intro, What is the web? 
 * Review course
 * What exactly is a URL
 * Dissecting web pages
@@ -158,10 +157,7 @@ Note I may make changes to the content of the class during the semester to impro
 __Details:__ [Week 1 Notes](https://github.com/trojanmediaart/wiki/Week-1-Notes)
    
 
-
-
-
-##### Assignment
+#### Assignment
 
 -Finish setting up storm account. Create Home page with Name.
 
@@ -182,7 +178,7 @@ Bad - </ > Ugly
 -Take Screen shot of home page when done
 
 
-##### Reading
+#### Reading
 
 - Read ???? Post 3 questions on the blog with tag R1
 - Tim Berners Lee
