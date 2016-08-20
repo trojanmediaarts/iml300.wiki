@@ -1,4 +1,4 @@
-[Home](https://github.com/trojanmediaarts/iml300/wiki/)  
+[[Home]]
 [Syllabus](https://github.com/trojanmediaarts/iml300/wiki/syllabus)  
   
 
