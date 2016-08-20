@@ -23,4 +23,4 @@ In this introductory course we will take a hands-on, workshop style approach to 
 
 ## Quick Links
 * [Syllabus](https://github.com/trojanmediaarts/iml300/wiki/Syllabus)  
-* [Schedule](https://github.com/trojanmediaarts/iml300/wiki/Syllabus#Weekly-Schedule)  
+* [Schedule](https://github.com/trojanmediaarts/iml300/wiki/Syllabus#weekly-schedule)  
