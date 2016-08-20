@@ -1,4 +1,7 @@
-*[[Home]]*  
-[[Syllabus]]
+**[[Home]]**
+  
+**[[Syllabus]]**  
+  
+**[[Resources]]**
   
 
