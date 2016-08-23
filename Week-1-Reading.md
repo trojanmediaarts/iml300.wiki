@@ -2,19 +2,10 @@ Week 1 Reading
 ====
 
 1. Tim Berners Lee et al., "The World-Wide Web", *The New Media Reader*
-2. HTML Introduction
 
 ## Questions
-Post 3 questions per reading.  
-  
-> use the following format to post your questions:
-
-```Markdown
-### your handle
-1. Question 1  
-2. Question 2  
-3. Question 3  
-```
+Post 3 questions per reading. 
+Copy and paste the text from [here](https://gist.github.com/trojanmediaarts/80d8482c0cbde97de2909b2b5b8dd767) at the end of this document.  Be sure to click __Save Page__ when you are finished.
 
 **N.B**  
 * *1. Enter your responses add the end of this document.  
