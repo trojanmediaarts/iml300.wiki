@@ -1,1 +1,1 @@
-* [Template]() for web page critique 
+* [Template](https://gist.github.com/trojanmediaarts/1277c63f444861b343f7a3bf50b324df#file-homework1template-html) for web page critique 
