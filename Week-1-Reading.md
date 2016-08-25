@@ -1,7 +1,9 @@
+
 Week 1 Reading
 ====
 
-1. Tim Berners Lee et al., "The World-Wide Web", *The New Media Reader*
+1. Tim Berners Lee et al., "The World-Wide Web", *The New Media Reader*  
+(Available on the MAP Wiki)
 
 ## Questions
 Post 3 questions per reading. 
@@ -14,3 +16,8 @@ You may respond if you have a thought, edit or answer. If you do respond please 
 * *2. If you need a line break then end the line with 2 spaces before hitting 'enter'*
 
 ---
+
+- Tim Berners Lee Article
+	- Read the Tim Berners Lee Article available on the MAP Wiki
+	- Post 3 questions pertaining to the reading on the Github Wiki, here. Follow the instructions for posting
+
