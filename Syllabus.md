@@ -1,7 +1,3 @@
-Title: USC-IML 300
-Author: Rhazes Spell
-Base Header Level: 1
-
 IML 300: Reading and Writing the Web
 ===
 
@@ -15,7 +11,7 @@ _SCI L105_
   
 __Professor:__ _Dr. Rhazes Spell_  
 __Email:__ rspell {at} usc {dot} edu   
-__Office Hours:__    
+__Office Hours:__  Monday 2:00-3:00PM  
 
 
 
@@ -197,7 +193,7 @@ __Details:__ [Week 1 Notes](https://github.com/trojanmediaart/wiki/Week-1-Notes)
 
 -----
 
-#### Module 3: Final Project
+### MODULE 3: WEB PROJECTS
 
 ### Week 11: (11/3) Project Brief; Introduction to Project management
 
@@ -225,13 +221,14 @@ __Details:__ [Week 1 Notes](https://github.com/trojanmediaart/wiki/Week-1-Notes)
 
 * Final presentations
 
-### Tools
+## Tools
 
 The tools that we will be using in class are notated below. Alternative tools are also listed by type if you would like to use something different. 
 
 #### Editors
 
 * [Brackets](http://brackets.io) __used in class__   
+	* [Emmet Plugin for brackets](https://github.com/emmetio/brackets-emmet)
 * [Atom](http://atom.io)
 * [Sublime](http://sublimetext.com)
 
@@ -245,3 +242,7 @@ The tools that we will be using in class are notated below. Alternative tools ar
 
 * [Cyberduck](http://cyberduck.io) Mac __used in class__
 * [Filezilla](https://filezilla-project.org/) WIN
+
+#### Chrome Plugins
+
+* [Page Ruler](https://chrome.google.com/webstore/detail/page-ruler/jlpkojjdgbllmedoapgfodplfhcbnbpn)
