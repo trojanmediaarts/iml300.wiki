@@ -1,6 +1,5 @@
 <!DOCTYPEhtml>
 <html>
-<head> This is a website page for HW 1 </head>
 <title> Janine Kim IML 300: Reading and Writing the Web </title>
 <hr>
 <body>
