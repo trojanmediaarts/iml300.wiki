@@ -6,10 +6,10 @@
 <body>
 <h1> Who am I? </h1>
 <h2>I like...</h2>
-<p the color blue
+<p>
+The color blue
 photography
-my dog Tommy>
-This is a paragraph.
+my dog Tommy.
 </p>
 <h2>I dislike...</h2>
 
