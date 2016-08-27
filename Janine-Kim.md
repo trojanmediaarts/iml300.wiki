@@ -30,9 +30,9 @@ Snapchat,
 and Instagram.
 </p>
 <h2> Some of my favorite sites: </h2>
-<a href="   ">
-<a href="   ">
-<a href="    ">
+<a href="http://www.medium.com">
+<a href="http://www.youtube.com">
+<a href="http://www.wix.com">
 These are links
 </a>
 </body>
