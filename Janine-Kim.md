@@ -35,4 +35,4 @@ and Instagram.
 <a href="http://www.wix.com"></a>
 </body>
 </html>
-</!DOCTYPEhtml>
+
