@@ -6,9 +6,9 @@
 <body>
 <h1> Who am I? </h1>
 <h2>I like...</h2>
-<p title="the color blue
+<p the color blue
 photography
-my dog Tommy">
+my dog Tommy>
 This is a paragraph.
 </p>
 <h2>I dislike...</h2>
