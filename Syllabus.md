@@ -10,10 +10,14 @@ _Thursdays, August 25 - December 1, 1:00 - 2:50 PM_
 _SCI L105_  
   
 __Professor:__ _Dr. Rhazes Spell_  
-__Email:__ rspell {at} usc {dot} edu   
-__Office Hours:__  Monday 2:00-3:00PM  
+__Email:__ _rspell {at} usc {dot} edu_   
+__Office Hours:__  _Monday 2:00-3:00PM, Media Arts & Practice office_  
 
-
+__Student Assistant:__ _Eric Liu_  
+__Email:__ _ericyl {at} usc {dot} edu_   
+__Office Hours:__  _Thursdays, after class by appointment_   
+  
+  
 
 ## Introduction
 
