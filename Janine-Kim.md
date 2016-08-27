@@ -6,7 +6,11 @@
 <body>
 <h1> Who am I? </h1>
 <h2>I like...</h2>
-<p title="
+<p title="the color blue
+photography
+my dog Tommy">
+This is a paragraph.
+</p>
 <h2>I dislike...</h2>
 
 <h2> My preferred creative media outlets: </h2>
