@@ -7,6 +7,8 @@ Week 1 Reading
 - Read the Tim Berners Lee Article available on the MAP Wiki
 	- Post 3 questions pertaining to the reading on the Github Wiki, here. Follow the instructions for posting  
 
+** Your reading questions are due by 8:00AM the day of class **.  
+
 ### Questions
 Post 3 questions per reading. 
 Copy and paste the text from [here](https://gist.github.com/trojanmediaarts/80d8482c0cbde97de2909b2b5b8dd767) at the end of this document.  Be sure to click __Save Page__ when you are finished.
