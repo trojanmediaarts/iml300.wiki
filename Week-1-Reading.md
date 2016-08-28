@@ -35,11 +35,11 @@ _yes because stevia is the new crack (paxtonha)_
 
 #### paxtonha	
 
-1. 
+1. For some reason I thought the web was first created for military purposes. Is this not true?
 
-2. 
+2. Is there a difference between "internet" and "web"? In the article "web" was used most often, but I feel like nowadays people say "internet" more.
 
-3. Should there be a hyphen in question2???
+3. How exactly did networks like MSN and AOL work? Were they each a different web?
 
 ---
 
