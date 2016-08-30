@@ -43,3 +43,13 @@ _yes because stevia is the new crack (paxtonha)_
 
 ---
 
+
+#### RCenicola	
+
+1. In the discussion of Internet protocols and HTTP, they use the term “stateless”. I understand that it is useful in creating efficient connections, but could we discuss exactly what being “stateless” entails? 
+
+2. The passage also discusses the development of the new HTML+ format. Who exactly creates these new formats, and how are they created? Who codes the code? Is it the same people at CERN who developed W3? Researchers at universities? 
+
+3. How do browsers work and what is their role? Are they sending URIs, receiving information, and translating that information to formats that we understand? 
+
+---
