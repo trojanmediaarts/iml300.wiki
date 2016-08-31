@@ -1,4 +1,3 @@
-<!DOCTYPE html> 
 <body> 
 <h1> Design Dating... </h1>
 
