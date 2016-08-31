@@ -14,9 +14,8 @@ Politics, calling people on a phone, paying my rent, when it's hot outside but c
 ## Preferred Applications
 <p> Spotify, Instagram, Snapchat </p> 
 
-<a href=" "> Links </a>
-<a href=" "> to my favorite </a> 
-<a href=" "> Websites </a> 
+<hr> 
 
-<p> 
+<a href=" "> Links </a> <p> ... </p> <a href=" "> to my favorite </a> <p> ... </p> <a href=" "> Websites </a> <p> ...</p>
+
 </body>
