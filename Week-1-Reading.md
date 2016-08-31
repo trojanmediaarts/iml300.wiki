@@ -53,3 +53,13 @@ _yes because stevia is the new crack (paxtonha)_
 3. How do browsers work and what is their role? Are they sending URIs, receiving information, and translating that information to formats that we understand? 
 
 ---
+
+#### averdadero
+
+1. Why isn’t more information about the internet and coding taught in public schools? Perhaps this is now changing, but I feel like so many are immersed in a world they don’t even understand and only a select few try to understand it. I think this is just as important as math or science, and arguably impacts people even more every day than many of the things taught in primary school. 
+
+2. What is the difference between HTTP and HTTPS? 
+
+3. The article briefly mentions Multipurpose Internet Mail Extensions. What exactly are they? What is a MIME header? 
+
+---
