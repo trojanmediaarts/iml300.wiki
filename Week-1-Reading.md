@@ -72,3 +72,11 @@ _yes because stevia is the new crack (paxtonha)_
 3. If W3 was developed for researchers to share and compare data, who had the idea of opening it up to the public?  
 
 ---
+
+#### Alyssa Matlosz
+1. How/when/why did URI become URL?
+
+2. If MIME is not like email - how did you transfer documents? If it was like how HTTP transferred documents through web pages, how is MIME any different than HTTP?
+
+3. How did the first computer to read HTML know how to read it? Did browsers have to be programmed to read it? - Did browsers exist prior to HTML and if so, what did they do?
+---
