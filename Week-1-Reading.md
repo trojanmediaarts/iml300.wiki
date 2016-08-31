@@ -63,3 +63,12 @@ _yes because stevia is the new crack (paxtonha)_
 3. The article briefly mentions Multipurpose Internet Mail Extensions. What exactly are they? What is a MIME header? 
 
 ---
+
+#### audeyshe
+1. I am confused about the difference between HTTP and MIME. HTTP is an extension of MIME, but then what is MIME?  
+
+2. I’ve always heard that HTML is the basis of coding, and that it is the first language that people who start coding should learn, but what about the others like JAVA, Python, C++ etc? How did those come about and how do they differ from HTML if HTML is so universal?  
+
+3. If W3 was developed for researchers to share and compare data, who had the idea of opening it up to the public?  
+
+---
