@@ -78,5 +78,5 @@ _yes because stevia is the new crack (paxtonha)_
 
 2. If MIME is not like email - how did you transfer documents? If it was like how HTTP transferred documents through web pages, how is MIME any different than HTTP?
 
-3. How did the first computer to read HTML know how to read it? Did browsers have to be programmed to read it? - Did browsers exist prior to HTML and if so, what did they do?
+3. How did the first computer to read HTML know how to read it? Did browsers have to be programmed to read it? Did browsers exist prior to HTML and if so, what did they do?
 ---
