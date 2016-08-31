@@ -73,7 +73,7 @@ _yes because stevia is the new crack (paxtonha)_
 
 ---
 
-#### Alyssa Matlosz
+#### alyssamatlosz
 1. How/when/why did URI become URL?
 
 2. If MIME is not like email - how did you transfer documents? If it was like how HTTP transferred documents through web pages, how is MIME any different than HTTP?
