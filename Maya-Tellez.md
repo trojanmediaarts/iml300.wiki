@@ -3,9 +3,16 @@
 <h1> Design Dating... </h1>
 
 <h2> Likes </h2>
-<p> Sunshine, not having to cook, movies, 
+<p> free food, movie theaters, vacation, coffee, boba, being outside</P> 
+ 
 <h2> Dislikes </h2>
+Politics, calling people on a phone, paying my rent, when it's hot outside but cold inside because of air conditioning </p>
+
 ## Preferred creative media 
+<p> video and photography</p>
+
+## Preferred Applications
+<p> Spotify, Instagram, Snapchat </p> 
 
 <a href=" "> Links </a>
 <a href=" "> to my favorite </a> 
