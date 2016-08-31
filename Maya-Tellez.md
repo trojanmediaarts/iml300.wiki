@@ -1,5 +1,5 @@
 <body> 
-<h1> Design Dating... </h1>
+<h1> Maya Tellez IML300 - DESIGN DATING </h1>
 
 <h2> Likes </h2>
 <p> free food, movie theaters, vacation, coffee, boba, being outside</P> 
