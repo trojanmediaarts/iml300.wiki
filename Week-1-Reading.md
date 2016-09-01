@@ -171,3 +171,12 @@ You may respond if you have a thought, edit or answer. If you do respond please 
 3. How much metainformation is stored over the Internet? How much metainformation does Google contain and how does it handle that capacity of all this information?
 
 ---
+
+#### lilyhoang7
+1. What is a network protocol?
+
+2. Is television still a competitor with the Web? Especially with the growth of online streaming services like Netflix?
+
+3. Many initiatives in "The Future" section seem to have been accomplished. What are some future goals that are relevant now?
+
+---
