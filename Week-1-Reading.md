@@ -187,4 +187,7 @@ You may respond if you have a thought, edit or answer. If you do respond please 
 2.   In every industry it's important to stay up to date - are there changes is often? How often do people who write code have to update what they know? Do the different way of writing code change/evolve?
 
 3. They talked about vt(a number) terminals - what does that unit of measurement refer to? 
+
+(Love these questions. ~ericyl)
+
 ---
