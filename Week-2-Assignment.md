@@ -16,10 +16,11 @@ Add a link to this assignment to your home page.
 
 #### 1. Typography
 
-Do the reading first! After the reading use what you have read and learned to find (1) good example of typography usage on the web and (1) bad example. Follow the instructions on in the Brief for sharing your results.
+Do the reading first! After the reading use what you have read and learned to find (1) good example of typography usage on the web and (1) bad example.  
+
+Follow the instructions on in the Brief for sharing your results.  
 
 	* [Template](https://gist.github.com/trojanmediaarts/1277c63f444861b343f7a3bf50b324df#file-homework1template-html) for web page critique 
-
 
 
 ## Tutorials
