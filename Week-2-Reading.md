@@ -3,7 +3,7 @@ Week 2 Reading
 
 1. [The web is 95% Typography](https://ia.net/know-how/the-web-is-all-about-typography-period)
 
-** Your reading questions are due by 8:00AM the day of class **.
+**Your reading questions are due by 8:00AM the day of class**.
 
 
 ## Questions
