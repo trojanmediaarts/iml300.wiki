@@ -153,3 +153,12 @@ You may respond if you have a thought, edit or answer. If you do respond please 
 3. In a small note in the 'Future' of the W3 section, Berners-Lee mentions "easy to use" servers to aid small organizations and individuals in content hosting. I love this idea because it's a clear shift in the democratization of information distribution than the now popular system of corporations selling domain names and file hosting. Was this idea of easily accessible servers ever expanded upon or iterated?
 
 ---
+
+#### mvasq19
+1. If html hadn't been as simple as it is now, how would not having a basic universal language affect the internet and how much would it have progressed today?
+
+2.Is html the simplest form of a hyper text?
+
+3. What exactly did gopher look like and how did it develop into the modern internet?
+
+---
