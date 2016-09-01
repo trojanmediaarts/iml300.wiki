@@ -180,3 +180,11 @@ You may respond if you have a thought, edit or answer. If you do respond please 
 3. Many initiatives in "The Future" section seem to have been accomplished. What are some future goals that are relevant now?
 
 ---
+
+#### mtellez13 
+1. How does learning computer languages effect your brain? Many studies have been done on human language but what might a written language do for your cognition and longer term mental health? 
+
+2.   In every industry it's important to stay up to date - are there changes is often? How often do people who write code have to update what they know? Do the different way of writing code change/evolve?
+
+3. They talked about vt(a number) terminals - what does that unit of measurement refer to? 
+---
