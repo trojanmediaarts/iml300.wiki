@@ -1,5 +1,6 @@
 ## Landing Page (version 2)
 
+Check back here later for more details on what you need to do to your home page for next week... (9/1)
 
 ## The Good, The Usable, The Innovative and The Ugly, part 1
 
