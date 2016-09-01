@@ -21,8 +21,7 @@ Do the reading first! After the reading use what you have read and learned to fi
 
 Follow the instructions on in the Brief for sharing your results.  
 
-	* [Template](https://gist.github.com/trojanmediaarts/1277c63f444861b343f7a3bf50b324df#file-homework1template-html) for web page critique 
-
+        * **An updated template link is coming tomorrow**
 
 ## Tutorials
 
