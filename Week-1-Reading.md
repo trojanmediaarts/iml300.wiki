@@ -81,3 +81,13 @@ _yes because stevia is the new crack (paxtonha)_
 3. How did the first computer to read HTML know how to read it? Did browsers have to be programmed to read it? Did browsers exist prior to HTML and if so, what did they do?
 
 ---
+
+#### taarons	
+
+1. Is HTML+ equivalent to the updated HTML versions (e.g. 2.0 or XHTML) or is it a separate more enriched kind of HTML? 
+
+2. The article set up WAIS and Gopher as more sophisticated programs but their search strategies are described as “parachuting” into information or a "menu system that gives less power to communicate options". If this is the case, why were they initially viewed as more valuable programs?
+
+3. The article mentions libwww as the current code library for the public domain but implied that the creation of other protocols would allow for more flexibility when new inventions come around. How would those other protocols manifest/effect the way the web is used today?
+
+---
