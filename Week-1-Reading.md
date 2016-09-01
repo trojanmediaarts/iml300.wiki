@@ -118,3 +118,12 @@ _yes because stevia is the new crack (paxtonha)_
 
 ---
 
+#### lyangbear
+
+1. Considering all the designers are trying to visualize the text message, why does the author say that the "killer app" of the Web is still the publication of pure textual format?
+
+2. Why does different protocols have to use different syntaxes? Why can't they be unified?
+
+3. What is the difference between the news transmission and text transmission? Why is there a specific NNTP Protocol? 
+
+---
