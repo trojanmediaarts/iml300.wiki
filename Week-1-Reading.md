@@ -99,3 +99,11 @@ _yes because stevia is the new crack (paxtonha)_
 3. At what point did the W3 not require users to type “www” before the search? Once it overcame the competitors in the field? 
 
 ---
+#### janineki
+1. How exactly are Gopher and WAIS different from the Internet? 
+
+2. If you use HTML+ along with HTML to code a web, what will be some key different features on the final web product than if you didn't use HTML+?
+
+3. What are some new developments in W3 today?
+
+---
