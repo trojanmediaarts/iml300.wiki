@@ -107,3 +107,14 @@ _yes because stevia is the new crack (paxtonha)_
 3. What are some new developments in W3 today?
 
 ---
+
+### tgibson030
+
+1. What would the Internet look like if an earlier hypertext model had prevailed?  
+
+2. After viewing the world's first website at (info.cern.ch), I started thinking about the scientists and engineers at CERN. What do we think their visions of the future Internet were like? How would they react to seeing, say, the Apple homepage? 
+
+3. How do we think the Web will advance in the next 5 years? In the next 10? 
+
+---
+
