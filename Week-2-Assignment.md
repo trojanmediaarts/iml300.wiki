@@ -21,7 +21,7 @@ Do the reading first! After the reading use what you have read and learned to fi
 
 Follow the instructions on in the Brief for sharing your results.  
 
-        * **An updated template link is coming tomorrow**
+* **An updated template link is coming tomorrow**
 
 ## Tutorials
 
