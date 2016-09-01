@@ -136,3 +136,12 @@ _yes because stevia is the new crack (paxtonha)_
 3. On table 54.1, I see that Gopher was registered by more people than W3 during April 1993 and 1994. But it failed to be a competitor of W3 and W3 currently dominates the Internet as a protocol. Do we think if another huge protocol is waiting ahead of us that can be an alternative of W3?  
 
 ---
+
+#### amusc
+1. What were the specific advantages of the other “superior” hypertext systems?  
+
+2. “The World-Wide Web” was originally published in 1994 and updated in 2002.  Given that a section was rewritten because “growth of the Web… has been so great”, what primary updates are now necessary (Berners 796)? What is considered obsolete?
+
+3. Which of the predicted future developments failed to gain traction, and why?
+
+---
