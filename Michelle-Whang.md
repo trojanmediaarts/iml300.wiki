@@ -38,7 +38,7 @@
        <br>
        <a href="http://www.themountainexpress.wordpress.com"> Mountain Express Poetry Blog </a>
        <br>
-       <a href="http://www.whangmic.wixsite.com/jewelrybox"> My Personal Blog </a>
+       <a href="http://www.watchsnowglobe.com/"> Snowglobe Perspective </a>
        
    </p>   
    <p style="color:red;"> P.S. Swipe right ;-) </p>
