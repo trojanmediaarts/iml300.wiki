@@ -91,3 +91,11 @@ _yes because stevia is the new crack (paxtonha)_
 3. The article mentions libwww as the current code library for the public domain but implied that the creation of other protocols would allow for more flexibility when new inventions come around. How would those other protocols manifest/effect the way the web is used today?
 
 ---
+#### zmalhotra
+1. If people nowadays use online streaming sources such as Netflix, Hulu, etc. can television still be seen as a competitor of the web? 
+
+2. Was (or is?? Is it still around?) HTTP its own language/ is it a code commonly used?
+
+3. At what point did the W3 not require users to type “www” before the search? Once it overcame the competitors in the field? 
+
+---
