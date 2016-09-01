@@ -31,7 +31,7 @@ _Amen, sista!_
 
 #### ericyoungliu
 
-1. placeholder 
+1. Can the notion that "Typography pushes the web forward" be twisted? In <a href="http://practicaltypography.com/billionaires-typewriter.html" target="_blank">The billionaire’s typewriter</a>, lawyer and typographer Matthew Butterick dismantles the elitist philosophy of Medium. 😂 😂 😂 🎩 🖊
 
 2. placeholder 
 
