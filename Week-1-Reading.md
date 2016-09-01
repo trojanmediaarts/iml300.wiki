@@ -188,6 +188,6 @@ You may respond if you have a thought, edit or answer. If you do respond please 
 
 3. They talked about vt(a number) terminals - what does that unit of measurement refer to? 
 
-(Love these questions. ~ericyl)
+(Love these questions! 🎃 🎺 ☕️ 👌 ~ericyl)
 
 ---
