@@ -14,6 +14,7 @@
 * [Resources](https://github.com/trojanmediaarts/iml300/wiki/Resources#week-1)
 
 *Week 2*
+* [[Week 2 Slides]]  
 * [[Week 2 Notes]]  
 * [[Assignment | Week 2 Assignment]]
 * [[Readings & Responses | Week 2 Reading]]
