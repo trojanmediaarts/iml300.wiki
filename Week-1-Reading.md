@@ -157,7 +157,7 @@ You may respond if you have a thought, edit or answer. If you do respond please 
 #### mvasq19
 1. If html hadn't been as simple as it is now, how would not having a basic universal language affect the internet and how much would it have progressed today?
 
-2.Is html the simplest form of a hyper text?
+2. Is html the simplest form of a hyper text?
 
 3. What exactly did gopher look like and how did it develop into the modern internet?
 
