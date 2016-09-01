@@ -24,12 +24,11 @@ You may respond if you have a thought, edit or answer. If you do respond please 
 ## Responses
 
 #### princemorgan
-1. WHy am I here?  
+1. What exactly is HTTP? I'm having trouble understanding what a network protocol is..?   
 
-2. Will FroYo always be non-fattening?  
-_yes because stevia is the new crack (paxtonha)_
+2. If URI is the website address, is that the same thing as URL?
 
-3. Should there be a hyphen in question2???
+3. What happened to companies like NextStep and Unix and why did Macintosh/PC survive? 
 
 ---
 
