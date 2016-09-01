@@ -145,3 +145,12 @@ _yes because stevia is the new crack (paxtonha)_
 3. Which of the predicted future developments failed to gain traction, and why?
 
 ---
+
+#### davisavi
+1. If one of the definitions of the W3 was to be a, "boundless information world in which all items have a reference by which they can be retrieved," how did the deep web, not readily accessible to most internet users, develop?
+
+2. Adding on to the above question, who creates the system of reference? In a post-structural lense, how do cultural biases and unconscious codes of data organization manifest in the internet's nebulous metadata?
+
+3. In a small note in the 'Future' of the W3 section, Berners-Lee mentions "easy to use" servers to aid small organizations and individuals in content hosting. I love this idea because it's a clear shift in the democratization of information distribution than the now popular system of corporations selling domain names and file hosting. Was this idea of easily accessible servers ever expanded upon or iterated?
+
+---
