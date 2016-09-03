@@ -21,7 +21,7 @@ Do the reading first! After the reading use what you have read and learned to fi
 
 Follow the instructions on in the Brief for sharing your results.  
 
-* **An updated template link is coming tomorrow**
+* [Template](https://github.com/trojanmediaarts/iml300/blob/master/week2/workshop/good_bad_ugly_typography.html)
 
 ## Tutorials
 
