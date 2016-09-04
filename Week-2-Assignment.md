@@ -28,7 +28,7 @@ Update your homepage to include the following:
 In next weeks class we will be moving your files to Storm.
  
 
-##3. The Good, The Usable, The Innovative and The Ugly, part 1
+##3. The Good, The Usable, The Innovative and The Ugly I
 
 On our journey to learning the we are going to benchmark what is currently good, and not so good, on the web.  Over the course of the next several weeks you will be finding good and bad examples of websites using different criteria. You will post examples and short descriptions of your findings on your website.
 
