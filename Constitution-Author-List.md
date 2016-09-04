@@ -147,3 +147,11 @@
 * author: Michelle  
 
 [[your Constitution text | michelle-constitution]]
+
+---
+
+#### section title  
+* _url to your section_  
+* author: trojanmediaarts  
+
+[[your Constitution text | trojanmediaarts-constitution]]
