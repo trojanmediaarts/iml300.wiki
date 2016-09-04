@@ -2,9 +2,7 @@
 * _url to your section_  
 * author: Tatiana  
 
-[your section][[tatiana-constitution]]
-
-
+[[your Constitution text | tatiana-constitution]]
 
 ---
 
@@ -12,9 +10,7 @@
 * _url to your section_  
 * author: Davis  
 
-[your section][[davis-constitution]]
-
-
+[[your Constitution text | davis-constitution]]
 
 ---
 
@@ -22,9 +18,7 @@
 * _url to your section_  
 * author: Noelle  
 
-[your section][[noelle-constitution]]
-
-
+[[your Constitution text | noelle-constitution]]
 
 ---
 
@@ -32,9 +26,7 @@
 * _url to your section_  
 * author: Ryan  
 
-[your section][[ryan-constitution]]
-
-
+[[your Constitution text | ryan-constitution]]
 
 ---
 
@@ -42,9 +34,7 @@
 * _url to your section_  
 * author: Morgan  
 
-[your section][[morgan-constitution]]
-
-
+[[your Constitution text | morgan-constitution]]
 
 ---
 
@@ -52,9 +42,7 @@
 * _url to your section_  
 * author: Tucker  
 
-[your section][[tucker-constitution]]
-
-
+[[your Constitution text | tucker-constitution]]
 
 ---
 
@@ -62,9 +50,7 @@
 * _url to your section_  
 * author: Paxton  
 
-[your section][[paxton-constitution]]
-
-
+[[your Constitution text | paxton-constitution]]
 
 ---
 
@@ -72,9 +58,7 @@
 * _url to your section_  
 * author: Lily  
 
-[your section][[lily-constitution]]
-
-
+[[your Constitution text | lily-constitution]]
 
 ---
 
@@ -82,9 +66,7 @@
 * _url to your section_  
 * author: Audrey  
 
-[your section][[audrey-constitution]]
-
-
+[[your Constitution text | audrey-constitution]]
 
 ---
 
@@ -92,9 +74,7 @@
 * _url to your section_  
 * author: Janine  
 
-[your section][[janine-constitution]]
-
-
+[[your Constitution text | janine-constitution]]
 
 ---
 
@@ -102,9 +82,7 @@
 * _url to your section_  
 * author: Yang  
 
-[your section][[yang-constitution]]
-
-
+[[your Constitution text | yang-constitution]]
 
 ---
 
@@ -112,9 +90,7 @@
 * _url to your section_  
 * author: Alison  
 
-[your section][[alison-constitution]]
-
-
+[[your Constitution text | alison-constitution]]
 
 ---
 
@@ -122,9 +98,7 @@
 * _url to your section_  
 * author: Zoe  
 
-[your section][[zoe-constitution]]
-
-
+[[your Constitution text | zoe-constitution]]
 
 ---
 
@@ -132,9 +106,7 @@
 * _url to your section_  
 * author: Alyssa  
 
-[your section][[alyssa-constitution]]
-
-
+[[your Constitution text | alyssa-constitution]]
 
 ---
 
@@ -142,9 +114,7 @@
 * _url to your section_  
 * author: Audey  
 
-[your section][[audey-constitution]]
-
-
+[[your Constitution text | audey-constitution]]
 
 ---
 
@@ -152,9 +122,7 @@
 * _url to your section_  
 * author: Maya  
 
-[your section][[maya-constitution]]
-
-
+[[your Constitution text | maya-constitution]]
 
 ---
 
@@ -162,9 +130,7 @@
 * _url to your section_  
 * author: Mark  
 
-[your section][[mark-constitution]]
-
-
+[[your Constitution text | mark-constitution]]
 
 ---
 
@@ -172,9 +138,7 @@
 * _url to your section_  
 * author: Amanda  
 
-[your section][[amanda-constitution]]
-
-
+[[your Constitution text | amanda-constitution]]
 
 ---
 
@@ -182,5 +146,4 @@
 * _url to your section_  
 * author: Michelle  
 
-[your section][[michelle-constitution]]
-
+[[your Constitution text | michelle-constitution]]
