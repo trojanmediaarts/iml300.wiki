@@ -46,6 +46,6 @@ In <a href="http://practicaltypography.com/billionaires-typewriter.html">The bil
 
 2. I've even heard that some fonts, if used for essays, actually get better grades regardless of their content. I wonder what causes this.
 
-3. How would a web designer gauge whether they font they're using is effective or not? Focus groups could certainly be a solution, but what if that isn't an option. 
+3. How would a web designer gauge whether the typography they're using is effective or not? Focus groups could certainly be a solution, but what if that isn't an option. 
 
 ---
