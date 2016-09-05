@@ -39,3 +39,13 @@ In <a href="http://practicaltypography.com/billionaires-typewriter.html">The bil
 3. The article purports text as a user interface – indeed, many programmers prefer the command line interface over manually traversing directories (GUI). Would websites that house enormous amounts of data (e.g. Netflix, Amazon) consider offering a TUI version of their services? 🏇  🎣  👽 👽 👽 👽
 
 ---
+
+#### paxtonha
+
+1. What makes certain fonts appealing to humans?
+
+2. I've even heard that some fonts, if used for essays, actually get better grades regardless of their content. I wonder what causes this.
+
+3. How would a web designer gauge whether they font they're using is effective or not? Focus groups could certainly be a solution, but what if that isn't an option. 
+
+---
