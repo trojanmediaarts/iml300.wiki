@@ -49,3 +49,13 @@ In <a href="http://practicaltypography.com/billionaires-typewriter.html">The bil
 3. How would a web designer gauge whether the typography they're using is effective or not? Focus groups could certainly be a solution, but what if that isn't an option. 
 
 ---
+
+#### lyangbear
+
+1. I'm curious about the percentage mentioned by the author. Why is it 95? Is it precise or just metaphor? 
+
+2. How to define the usability of typography?
+
+3. Why is craigslist considered as a good example? Does "treating text as interface" only mean to use text as hyperlink? 
+
+---
