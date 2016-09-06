@@ -78,6 +78,6 @@ In <a href="http://practicaltypography.com/billionaires-typewriter.html">The bil
 
 2. How do image-rich versus text-rich sites affect your consumption of their information?
 
-3. In graphic design, different colors, typefaces, and elements can create different impacts— what of the physcology of typography?
+3. In graphic design, different colors, typefaces, and elements can create different impacts— what of the psychology of typography?
 
 ---
