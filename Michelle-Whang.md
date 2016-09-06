@@ -5,7 +5,7 @@
 <body>
 <ul>
   <li><a href ="https://github.com/trojanmediaarts/iml300/wiki/Michelle-Whang-Dating-Website-Body">About</a></li>
-  <li>Links</li>
+  <li><a href="https://github.com/trojanmediaarts/iml300/wiki/Michelle-Whang-Favorite-Websites">Links</a></li>
   <li>Assignments</li>
 </ul>
 </body>
