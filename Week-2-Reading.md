@@ -62,10 +62,12 @@ In <a href="http://practicaltypography.com/billionaires-typewriter.html">The bil
 
 #### shellymw
 
-1. What are the most popular and best looking fonts for basic, modern webpages? 
+1. What are the most popular and best looking fonts for basic, modern webpages? What are the best resources to find fonts for the different purposes you are looking for?
 
 2. Curious about typography in web design versus typography in lyric videos on YouTube-- what are the differences in design, if any?
 
 3. Is the best way to catch a user's eye using unique fonts or using unique layouts? I'm aware that both can be argued for, but what seems to be the most effective method? 
+
+4. What is the difference between typeface and font?
 
 ---
