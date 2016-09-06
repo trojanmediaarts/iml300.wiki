@@ -81,3 +81,14 @@ In <a href="http://practicaltypography.com/billionaires-typewriter.html">The bil
 3. In graphic design, different colors, typefaces, and elements can create different impacts— what of the psychology of typography?
 
 ---
+
+### tgibson030
+
+1. Emojis have changed one of our most popular channels for communication -- texting -- by making it more visual than it ever has been before. Emojis do exist on the web, but do we think we will see a similar visual language reach a similar level of popularity on the Internet? 
+
+2. As the article points out, some of the most popular websites are text-rich sites. What might they look like if they were to communicate most of their information through symbols like emojis? Would these sites be more or less accessible? 
+
+3. What are some of the consequences of mixing different fonts on a webpage? Aside from the fact that inconsistency can be visually unappealing, how would this affect the consumption and retention of information?  
+
+---
+
