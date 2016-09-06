@@ -71,3 +71,13 @@ In <a href="http://practicaltypography.com/billionaires-typewriter.html">The bil
 4. What is the difference between typeface and font?<br><em>(Typeface is the design of letterforms while a font is its delivery mechanism for print/digital use. Ex: <em>Helvetica</em> is a typeface while <em>Helvetica Bold Oblique</em> is a font ~ericyoungliu)</em>
 
 ---
+
+#### amusc
+
+1. David Carson’s use of type to obscure information that he thought was uninteresting and so forth seems to contradict arguments in this article. Where is the divide between clarity and artistic expression?
+
+2. How do image-rich versus text-rich sites affect your consumption of their information?
+
+3. In graphic design, different colors, typefaces, and elements can create different impacts— what of the physcology of typography?
+
+—
