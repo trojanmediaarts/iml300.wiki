@@ -59,3 +59,13 @@ In <a href="http://practicaltypography.com/billionaires-typewriter.html">The bil
 3. Why is craigslist considered as a good example? Does "treating text as interface" only mean to use text as hyperlink? 
 
 ---
+
+#### shellymw
+
+1. What are the most popular and best looking fonts for basic, modern webpages? 
+
+2. Curious about typography in web design versus typography in lyric videos on YouTube-- what are the differences, if any?
+
+3. Is the best way to catch a user's eye using unique fonts or using unique layouts? I'm aware that both can be argued for, but what seems to be the most effective method? 
+
+---
