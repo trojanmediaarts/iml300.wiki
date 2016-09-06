@@ -56,7 +56,7 @@ In <a href="http://practicaltypography.com/billionaires-typewriter.html">The bil
 
 2. How to define the usability of typography?
 
-3. Why is craigslist considered as a good example? Does "treating text as interface" only mean to use text as hyperlink? 
+3. Why is craigslist considered as a good example? Does "treating text as interface" only mean to use text as hyperlink?
 
 ---
 
@@ -68,6 +68,6 @@ In <a href="http://practicaltypography.com/billionaires-typewriter.html">The bil
 
 3. Is the best way to catch a user's eye using unique fonts or using unique layouts? I'm aware that both can be argued for, but what seems to be the most effective method? 
 
-4. What is the difference between typeface and font?
+4. What is the difference between typeface and font? (Typeface is the design of letterforms; font describe its delivery mechanism for print/digital use. Ex: Helvetica is a typeface while Helvetica Bold Oblique is a font ~ericyoungliu)
 
 ---
