@@ -80,4 +80,4 @@ In <a href="http://practicaltypography.com/billionaires-typewriter.html">The bil
 
 3. In graphic design, different colors, typefaces, and elements can create different impacts— what of the physcology of typography?
 
-—
+---
