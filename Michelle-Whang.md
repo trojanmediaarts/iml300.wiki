@@ -4,8 +4,7 @@
 </head>
 <body>
 <ul>
-<href ="https://github.com/trojanmediaarts/iml300/wiki/Michelle-Whang-Dating-Website-Body"
-  <li>About</li></href>
+  <li><href ="https://github.com/trojanmediaarts/iml300/wiki/Michelle-Whang-Dating-Website-Body"About</href></li>
   <li>Links</li>
   <li>Assignments</li>
 </ul>
