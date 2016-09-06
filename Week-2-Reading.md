@@ -44,7 +44,7 @@ In <a href="http://practicaltypography.com/billionaires-typewriter.html">The bil
 
 1. What makes certain fonts appealing to humans?
 
-2. I've even heard that some fonts, if used for essays, actually get better grades regardless of their content. I wonder what causes this.<br>(Absolutely – Baskerville is the <a href="http://opinionator.blogs.nytimes.com/2012/08/08/hear-all-ye-people-hearken-o-earth/?_r=0">world's most persuasive typeface</a> ~ericyoungliu)
+2. I've even heard that some fonts, if used for essays, actually get better grades regardless of their content. I wonder what causes this.<br>(<em>Absolutely – Baskerville is the <a href="http://opinionator.blogs.nytimes.com/2012/08/08/hear-all-ye-people-hearken-o-earth/?_r=0">world's most persuasive typeface</a> ~ericyoungliu</em>)
 
 3. How would a web designer gauge whether the typography they're using is effective or not? Focus groups could certainly be a solution, but what if that isn't an option. 
 
