@@ -116,6 +116,6 @@ In <a href="http://practicaltypography.com/billionaires-typewriter.html">The bil
 
 1. Would the design of the font itself be in micro-typography? 
 
-2. I’m still a little confused on the difference between typography and typeface –is typeface the design of the letters, and typography is the arrangement in accordance to the webpage? 
+2. I’m still a little confused on the difference between typography and typeface –is typeface the design of the letters, and typography is the arrangement in accordance to the webpage?<br>(<em>EXACTLY! Typography includes designing a hierarchy ~ ericyoungliu</em>)
 
 3. The author writes "the resolution issue makes it hard to stay focused for more than five minutes”. I’m assuming he’s referring to the readability of fonts, so if the resolution was better, would we have an easier time reading online for longer periods of time? What is the difference between reading on screen vs. reading on paper? Is it a resolution issue?<br>(<em>Matthew Butterick on <a href="http://practicaltypography.com/system-fonts.html">System fonts</a> ~ericyoungliu</em>)
