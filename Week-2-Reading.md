@@ -94,10 +94,10 @@ In <a href="http://practicaltypography.com/billionaires-typewriter.html">The bil
 
 ### RCenicola
 
-1. asdf
+1. In the work world, is the web designer the one who is actually coding the website, or does he/she only oversee the entire process? I can see it is hard to be able to see the design of a page coming together when you are just looking at code. 
 
-2. I have come across some websites that break free from the traditional scrolling design that we are used to and use an interface that can be scrolled in any direction (example: [USC Iovine & Young Academy Website](http://iovine-young.usc.edu/) ). How will new technologies such as this change the way typography is applied? Will the same principles apply? Is it difficult to make websites like this? 
+2. I have come across some websites that break free from the traditional scrolling design that we are used to and use an interface that can be scrolled in any direction (example: [USC Iovine & Young Academy Website](http://iovine-young.usc.edu/)). How will new technologies such as this change the way typography is applied? Will the same principles apply? Is it difficult to make websites like this? 
 
-3. asdf  
+3. Is there any critical analysis or some studies of modern typography? I can imagine students in the future studying the typography we use now, associating it with a certain "typographic era" and comparing it to other eras. How often do prominent designs change? Do they?  
 
 ---
