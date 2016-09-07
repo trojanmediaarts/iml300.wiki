@@ -1,4 +1,4 @@
-<html href="about.html">
+<html>
 <title> Janine Kim IML 300: Reading and Writing the Web </title>
 <hr>
 <body>
