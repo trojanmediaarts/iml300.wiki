@@ -92,3 +92,12 @@ In <a href="http://practicaltypography.com/billionaires-typewriter.html">The bil
 
 ---
 
+### RCenicola
+
+1. asdf
+
+2. I have come across some websites that break free from the traditional scrolling design that we are used to and use an interface that can be scrolled in any direction (example: [USC Iovine & Young Academy Website](http://http://iovine-young.usc.edu/) ). How will new technologies such as this change the way typography is applied? Will the same principles apply? Is it difficult to make websites like this? 
+
+3. asdf  
+
+---
