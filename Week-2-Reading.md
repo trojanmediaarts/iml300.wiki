@@ -101,3 +101,13 @@ In <a href="http://practicaltypography.com/billionaires-typewriter.html">The bil
 3. Is there any critical analysis or some studies of modern typography? I can imagine students in the future studying the typography we use now, associating it with a certain "typographic era" and comparing it to other eras. How often do prominent designs change? Do they?  
 
 ---
+
+####averdadero
+
+1. How do new fonts become usable by other people, especially for online usage? Can we just download them and use them? 
+
+2. What makes certain fonts/typeface more attractive than others? Why do we hate Comic Sans so much? Are there psychological reasons?
+
+3. Do other languages that utilize symbols have as many typefaces as the Roman/Latin alphabet? Do these languages affect the typography? 
+
+---
