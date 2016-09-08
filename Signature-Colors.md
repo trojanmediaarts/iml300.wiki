@@ -63,9 +63,8 @@ Your final entry should look like this:
   
 
 ### paxton  
-```
-  *#AFAFAF
-```
+
+  * #F26722
   
 
 ### hannah   
