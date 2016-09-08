@@ -1,10 +1,10 @@
 <html>
 <title> Janine Kim IML 300: Reading and Writing the Web </title>
-<style="list-style-type:circle">
+
 <ul>
-<li>About</li>
-<li>Links</li>
-<li>Assignments</li>
+<li><a href="about.html">About</a></li>
+<li><a href="about.html">Links</a></li>
+<li><a href="about.Assignments"></a></li>
 </ul>
 <hr>
 <body>
