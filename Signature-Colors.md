@@ -58,9 +58,8 @@ Your final entry should look like this:
   
 
 ### james  
-```
-  *#8B8B8B
-```
+
+  * #7FFF00
   
 
 ### paxton  
