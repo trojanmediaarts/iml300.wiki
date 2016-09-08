@@ -103,7 +103,7 @@ Your final entry should look like this:
 
 ### audrey   
 
-  *#CCE0FF
+  * #CCE0FF
 
   
 
