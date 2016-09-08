@@ -65,9 +65,6 @@ Recall, HTML tags are organized in a tree fashion much like our file directories
 </div>
 ```
 
-* [zombie ipsum](http://www.zombieipsum.com/)
-* [samuel jackson ipsum](http://slipsum.com/)
-
 ---
 
 ## Introducing CSS
@@ -77,7 +74,6 @@ Recall, HTML tags are organized in a tree fashion much like our file directories
 **Cascading Stylesheets (CSS)** are concerned with the presentation of a web page.  
 
 Cascading refers to the fact that children inherit the styles of their parent
-
 
 
 ---
