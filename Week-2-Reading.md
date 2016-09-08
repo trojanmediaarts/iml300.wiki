@@ -173,3 +173,13 @@ In <a href="http://practicaltypography.com/billionaires-typewriter.html">The bil
 2. Why do different browsers and platforms render fonts differently?
 
 3. Is the title "Web Design is 95% Typography" still relevant today?
+
+---
+#### AudreyJoung
+1. So is the article arguing that typography is eventually more important than the content on the web? 
+
+2. If one of the main reasons of online journalism taking over print journalism is versatile types of typography online, would making some effort to change typography style in print journalism help people read more print newspaper?  
+
+3. How are ’typography’ and ’typeface’ exactly different from one another?   
+
+---
