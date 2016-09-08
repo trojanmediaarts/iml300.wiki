@@ -8,3 +8,5 @@
 
 ## week 3
 * [[Signature Colors]]
+* [Storm Access](https://mapwiki.sca.usc.edu/wiki/pages/22h0L5/Storm_Access.html)  
+* [Fun Lorum Ipsum](https://designshack.net/articles/inspiration/30-useful-and-hilarious-lorem-ipsum-generators/)
