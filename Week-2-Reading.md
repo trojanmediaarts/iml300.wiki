@@ -164,3 +164,12 @@ In <a href="http://practicaltypography.com/billionaires-typewriter.html">The bil
 2. What is the distinction between fonts and typefaces? Typography and graphic design?
 
 3. Must typeface be minimal when using text as user interface?
+
+---
+#### lilyhoang7
+
+1. New fonts are created often. Could it be argued that there are too many fonts?
+
+2. Why do different browsers and platforms render fonts differently?
+
+3. Is the title "Web Design is 95% Typography" still relevant today?
