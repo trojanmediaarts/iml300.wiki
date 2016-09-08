@@ -157,3 +157,10 @@ In <a href="http://practicaltypography.com/billionaires-typewriter.html">The bil
 3. Why are certain typefaces today widely considered standard, such as Times New Roman or Helvetica?
 
 ---
+####davisavi
+
+1. How does typography impact the credibility of a website? How do we read the aesthetic of the textual layout of a site as context clues for epistemological validity?
+
+2. What is the distinction between fonts and typefaces? Typography and graphic design?
+
+3. Must typeface be minimal when using text as user interface?
