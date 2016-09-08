@@ -132,3 +132,6 @@ Your final entry should look like this:
 ```
   *#5B5B5B
 ```
+
+### zoe   
+  *#7EFFF4
