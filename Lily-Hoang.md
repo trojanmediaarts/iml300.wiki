@@ -1,6 +1,14 @@
 <html>
 <body>
+<ul>
+<li><a href="https://github.com/trojanmediaarts/iml300/wiki/aboutlily.html
+ l">About</a></li>
+<li><a href="https://github.com/trojanmediaarts/iml300/wiki/linkslily.html
+ ">Links</a></li>
+<li><a href="https://github.com/trojanmediaarts/iml300/wiki/indexlily.html
+ ">Assignments</a></li>
 
+</ul>
 
 <h1>Lily Hoang</h1>
 <hr>
