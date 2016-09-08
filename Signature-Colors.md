@@ -82,7 +82,7 @@ Your final entry should look like this:
 
 ### janine   
 ```
-  *#959595
+  *#33cccc
 ```
   
 
