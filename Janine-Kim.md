@@ -3,8 +3,8 @@
 
 <ul>
 <li><a href="about.html">About</a></li>
-<li><a href="about.html">Links</a></li>
-<li><a href="about.html">Assignments</a></li>
+<li><a href="links.html">Links</a></li>
+<li><a href="index.html">Assignments</a></li>
 </ul>
 <hr>
 <body>
