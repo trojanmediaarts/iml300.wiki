@@ -17,3 +17,9 @@ Politics, calling people on a phone, paying my rent, when it's hot outside but c
 
 <a href="https://www.viceland.com/en_us"> Links to</a> <p>...</p> <a href="https://www.reddit.com/">my favorite </a> <p>...</p> <a href="http://www.rad.co/us/#"> websites </a>
 </body>
+
+<hr> 
+
+<a href="  "> About </a> 
+<a href="  "> Links </a> 
+<a href="  "> Assignments </a> 
