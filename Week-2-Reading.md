@@ -201,3 +201,11 @@ In <a href="http://practicaltypography.com/billionaires-typewriter.html">The bil
 
 --- 
 ---
+#### audeyshe
+1. I agree with the statement "The argument that we do not have enough fonts at our disposition is as good as irrelevant," but it confuses me because there are SO MANY fonts these days that I can't imagine anyone complaining that we don't have enough fonts. How many fonts were there in 2006?   
+
+2. I know that some fonts can change in different contexts. Is there a way to fix this? For example, when I use a font in keynote, it changes when I open it on another computer in powerpoint...it's a huge struggle. 
+
+3. With typography, I feel like the main concern is readability. However, what if you want to make a point, but in order to make your point, the font is hard to read, on purpose? Is that still considered typography, or art?  
+
+---
