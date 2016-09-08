@@ -82,7 +82,7 @@ Your final entry should look like this:
 
 ### janine   
 ```
-  *#33cccc
+  *#959595
 ```
   
 
@@ -133,3 +133,7 @@ Your final entry should look like this:
   *#5B5B5B
 ```
 	  
+### davisavi   
+```
+  *#5500ff
+```
