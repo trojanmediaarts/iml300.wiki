@@ -189,3 +189,15 @@ In <a href="http://practicaltypography.com/billionaires-typewriter.html">The bil
 2. There are specific fonts that convey different emotions/time periods. However, using these specific fonts can also seem outdated and laughable (for example, if you see WordArt you immediately think 2000s and laugh). When and how do these font styles change, and how do we keep updated?
 
 3. Will serif text eventually become obsolete?
+
+---
+
+#### mtellez13
+1. What makes the author qualified? 
+
+2.  Isn't typography mostly subjective? Legibility is certainly a large component, but doesn't style preference vary person to person. Therefore, how exactly can you quantify good use of typography. 
+
+3.  If there is a way in the field to qualify what is good typography use what is it. The article essentially says it's 95% of the job, but if you can't say how to how to do it correctly, that doesn't really help. 
+
+--- 
+---
