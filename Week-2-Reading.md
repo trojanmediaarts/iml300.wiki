@@ -139,3 +139,10 @@ In <a href="http://practicaltypography.com/billionaires-typewriter.html">The bil
 3. As the world becomes more and more digitalized, will typography take the place of logos or are the two concepts not redundant?
 
 ---
+####mvasq19
+
+1. What is the difference between a typeface and typography?
+
+2. How do content creators make sure that their typeface choices will be easily readable across different platforms?
+
+3. If they notice that their content is unclear, how do they make it more visible and pleasing for the reader to experience?
