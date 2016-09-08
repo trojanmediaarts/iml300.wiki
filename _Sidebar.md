@@ -23,9 +23,7 @@
 
 *Week 3*
 * [[Week 3 Slides]]  
-* [[Week 3 Notes]]  
 * [[Assignment | Week 3 Assignment]]
-* [[Readings & Responses | Week 3 Reading]]
 * [Resources](https://github.com/trojanmediaarts/iml300/wiki/Resources#week-3)
 
 
