@@ -150,8 +150,8 @@
 
 ---
 
-#### section title  
-* _url to your section_  
+#### Amendment 26  
+* http://storm.usc.edu/~rspell/assignments/constitution.html  
 * author: trojanmediaarts  
 
 [[your Constitution text | trojanmediaarts-constitution]]
