@@ -10,3 +10,9 @@
 * [[Signature Colors]]
 * [Storm Access](https://mapwiki.sca.usc.edu/wiki/pages/22h0L5/Storm_Access.html)  
 * [Fun Lorum Ipsum](https://designshack.net/articles/inspiration/30-useful-and-hilarious-lorem-ipsum-generators/)
+* [Web Typography](http://webtypography.net/toc/)  in particular
+   1. [Lead around Blockquotes](http://webtypography.net/2.3.3)
+   2. [Vertical Motion](http://webtypography.net/2.2.1)
+   3. [Continuous Text](http://webtypography.net/2.3.2)
+   4. [**Composing with Size**](http://webtypography.net/3.1.1)
+
