@@ -146,3 +146,12 @@ In <a href="http://practicaltypography.com/billionaires-typewriter.html">The bil
 2. How do content creators make sure that their typeface choices will be easily readable across different platforms?
 
 3. If they notice that their content is unclear, how do they make it more visible and pleasing for the reader to experience?
+
+#### alyssamatlosz
+1. By listing the websites that treat text as interface, is it implying that these are good examples of typography? I understand the minimalism of google or the usability of flickr, but the set up of reddit is hard for me to look at because of it’s overwhelming amount of text. 
+
+2. At the time when this was written - was the web actually 95% typography? Was this because pictures took up more memory/server space? It seems unlikely this would be the percentage today.
+
+3. Why are certain typefaces today widely considered standard, such as Times New Roman or Helvetica?
+
+---
