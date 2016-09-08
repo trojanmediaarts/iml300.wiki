@@ -1,6 +1,6 @@
 ### 1. Choose a signature color
 
-In the spirit of [Yves Klein](https://en.wikipedia.org/wiki/International_Klein_Blue) choose a signature color and record its  value in a proper CSS color format on the [[Signature Color]] page.
+In the spirit of [Yves Klein](https://en.wikipedia.org/wiki/International_Klein_Blue) choose a signature color and record its  value in a proper CSS color format on the [[Signature Colors]] page.
 
 
 
