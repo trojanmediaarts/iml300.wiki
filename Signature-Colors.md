@@ -86,9 +86,7 @@ Your final entry should look like this:
   
 
 ### yang   
-```
-  *#9A9A9A
-```
+*#4ddbff
   
 
 ### alison   
