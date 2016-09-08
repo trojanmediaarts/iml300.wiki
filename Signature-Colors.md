@@ -17,10 +17,10 @@ Your final entry should look like this:
 ---
    
 ### tatiana  
-* #1A1A1A
-
+```
+  *#1A1A1A
+```
   
-
 ### davis  
 ```
   *#343434
