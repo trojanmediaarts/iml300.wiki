@@ -40,14 +40,14 @@ IML 300 Reading and Writing the Web
 
 ## Tags we know
 
-1.```<html>,<head>,<body>```
-2.  ```<p>, <br>```
-3. ```<a href="">```
-4. ```<h1>...<h6>```
-5. ```<ul>, <ol>```
-6. ```<li>```
-7. ```<div>, <span>```
-8. ```<img src="">```
+1.```<html>,<head>,<body>```  
+2.  ```<p>, <br>```  
+3. ```<a href="">```  
+4. ```<h1>...<h6>```  
+5. ```<ul>, <ol>```  
+6. ```<li>```  
+7. ```<div>, <span>```  
+8. ```<img src="">```  
  
 ---
 
