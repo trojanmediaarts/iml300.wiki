@@ -7,10 +7,6 @@
     <h1>Website Critique</h1>
     <h2>Typography</h2>
     
-    <!--  =-=-=-=-=-=-=-=-=-=-=-= --> 
-    <!--  Good Typography Example -->
-    <!--  =-=-=-=-=-=-=-=-=-=-=-= -->
-    
     <div>
         <h3>1. Good Typography</h3>        
         <a href="http://URL of Example">
@@ -20,11 +16,6 @@
 This website is super cool in the way that you interact with it. As you scroll through you get a variety of really aesthetically pleasing fonts and colors. I think what is so successful is how smooth and easy it is to move throughout the cite, while still being able to get information. 
         </p>
     </div>
-
-    
-    <!--  =-=-=-=-=-=-=-=-=-=-=-= -->
-    <!--  Bad Typography Example -->
-    <!--  =-=-=-=-=-=-=-=-=-=-=-= -->
     
     <div>
         <h3>2. Bad Typography</h3>        
