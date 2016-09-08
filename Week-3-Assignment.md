@@ -52,11 +52,13 @@ What you need to do is:
 
 #### Item 3 Details
 
-Your section will have at least a section of the constitution that comes before or after it.     
+* Your section will have at least a section of the constitution that comes before or after it.     
 
-You will need to talk to your classmates to get the title of the immediate sections that come before and/or after your section.    
+* You will need to talk to your classmates to get the title of the immediate sections that come before and/or after your section.    
 
-Once you have these titles and URLs then you need to add them to your document so that someone can navigate from your page to the next or previous page of the constitution.   
+* You can get the URL for the sections by looking at the source code of the course home page  
+
+* Once you have these titles and URLs then you need to add them to your document so that someone can navigate from your page to the next or previous page of the constitution.   
 
 
 
