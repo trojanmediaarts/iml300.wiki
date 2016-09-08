@@ -5,7 +5,7 @@
 <li><a href="about.html">About</a></li>
 <li><a href="links.html">Links</a></li>
 <li><a href="index.html">Assignments</a></li>
-<a href="/directory1/sub-directory2">Open folder.</a>
+
 </ul>
 <hr>
 <body>
