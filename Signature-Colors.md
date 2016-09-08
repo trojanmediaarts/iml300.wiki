@@ -102,9 +102,9 @@ Your final entry should look like this:
   
 
 ### audrey   
-```
-  *#B0B0B0
-```
+
+  *#CCE0FF
+
   
 
 ### maya   
