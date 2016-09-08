@@ -4,7 +4,7 @@
 <ul>
 <li><a href="about.html">About</a></li>
 <li><a href="about.html">Links</a></li>
-<li><a href="about.Assignments"></a></li>
+<li><a href="about.html">Assignments"></a></li>
 </ul>
 <hr>
 <body>
