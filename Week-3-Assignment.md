@@ -25,7 +25,7 @@ do the following tutorials:
 
 ### 3. U.S. Constitution Markup 
 
-Using the process from this week's tutorial you will be marking up and styling the US Constitution as class. Each of you has been assigned a section of the constitution. You can find your assigned raw text [[here | Constitution Text]].
+Using the process from this week's tutorial you will be marking up and styling the US Constitution as class. Each of you has been assigned a section of the constitution. You can find your assigned raw text on the [[ Constitution Author List]].
 
 What you need to do is:  
 
