@@ -147,6 +147,8 @@ In <a href="http://practicaltypography.com/billionaires-typewriter.html">The bil
 
 3. If they notice that their content is unclear, how do they make it more visible and pleasing for the reader to experience?
 
+---
+
 #### alyssamatlosz
 1. By listing the websites that treat text as interface, is it implying that these are good examples of typography? I understand the minimalism of google or the usability of flickr, but the set up of reddit is hard for me to look at because of it’s overwhelming amount of text. 
 
