@@ -184,7 +184,7 @@ In <a href="http://practicaltypography.com/billionaires-typewriter.html">The bil
 
 ---
 #### princemorgan
-1. Which is more noticeable, bad typography or good typography? (personally I think bad typography)
+1. Which is more noticeable, bad typography or good typography? (personally I think bad typography)<br>(<em>Good Typography should be <a href="http://www.arts.ucsb.edu/faculty/reese/classes/artistsbooks/Beatrice%20Warde,%20The%20Crystal%20Goblet.pdf">invisible</a></em> ~ericyoungliu)
 
 2. There are specific fonts that convey different emotions/time periods. However, using these specific fonts can also seem outdated and laughable (for example, if you see WordArt you immediately think 2000s and laugh). When and how do these font styles change, and how do we keep updated?
 
