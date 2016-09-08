@@ -23,3 +23,5 @@ Politics, calling people on a phone, paying my rent, when it's hot outside but c
 <a href="https://github.com/trojanmediaarts/iml300/wiki/aboutmaya.html"> About </a> <br>
 <a href="https://github.com/trojanmediaarts/iml300/wiki/linksmaya.html"> Links </a>  <br> 
 <a href="  "> Assignments </a> 
+
+<hr> 
