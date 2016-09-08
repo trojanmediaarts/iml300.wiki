@@ -59,7 +59,7 @@ Your final entry should look like this:
 
 ### james  
 
-  * #7FFF00
+  * #FFC661
   
 
 ### paxton  
