@@ -23,7 +23,7 @@ Your final entry should look like this:
   
 ### davis  
 
-  * #5500ff
+  * #5500FF
 
   
 
