@@ -168,7 +168,7 @@ In <a href="http://practicaltypography.com/billionaires-typewriter.html">The bil
 ---
 #### lilyhoang7
 
-1. New fonts are created often. Could it be argued that there are too many fonts?
+1. New fonts are created often. Could it be argued that there are too many fonts?<br>(<em>Quote by Kurt Weidemann: "There are ten, maybe fifteen very good typefaces, which I can agree with at least. There are 30,000 on the market, of which 29,990 can be sunk in the Pacific Ocean without causing any cultural damage." ~ericyoungliu</em>)
 
 2. Why do different browsers and platforms render fonts differently?
 
