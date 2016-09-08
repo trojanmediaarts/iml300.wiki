@@ -130,3 +130,12 @@ In <a href="http://practicaltypography.com/billionaires-typewriter.html">The bil
 3. It seems that when designing the typography, an equally important factor in designing a clean, beautiful webpage is knowing how to position the lines/divides/decorative designs around the letters. How do you start doing this as well?
 
 ---
+#### taarons
+
+1. How would the limited number of fonts affect the importance of typography in web design?
+
+2. As the article draws the line between good typeface and good typography, how then can you define the needed assets for creating nice typography if typeface is not a primary determiner?  
+
+3. As the world becomes more and more digitalized, will typography take the place of logos or are the two concepts not redundant?
+
+---
