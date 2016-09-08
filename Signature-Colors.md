@@ -22,9 +22,9 @@ Your final entry should look like this:
 ```
   
 ### davis  
-```
-  *#343434
-```
+
+  * #5500ff
+
   
 
 ### noelle  
