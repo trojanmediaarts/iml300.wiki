@@ -20,6 +20,6 @@ Politics, calling people on a phone, paying my rent, when it's hot outside but c
 
 <hr> 
 
-<a href="  "> About </a> 
-<a href="  "> Links </a> 
+<a href="  "> About </a> <br>
+<a href="  "> Links </a>  <br> 
 <a href="  "> Assignments </a> 
