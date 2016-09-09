@@ -108,9 +108,9 @@ Your final entry should look like this:
   
 
 ### maya   
-```
-  *#B4B4B4
-```
+
+  *#669999
+
   
 
 ### mark   
