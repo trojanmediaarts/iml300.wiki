@@ -90,9 +90,9 @@ Your final entry should look like this:
   
 
 ### alison   
-```
-  *#484848
-```
+
+  * #979BC5
+
   
 
 ### alyssa   
