@@ -135,7 +135,7 @@
 ---
 
 #### section title  
-* _url to your section_  
+* http://storm.usc.edu/~verdader/IML300/assignments/constitution.html 
 * author: Amanda  
 
 [[your Constitution text | amanda-constitution]]
@@ -143,7 +143,7 @@
 ---
 
 #### section title  
-* _url to your section_  
+* _url to your section_
 * author: Michelle  
 
 [[your Constitution text | michelle-constitution]]
