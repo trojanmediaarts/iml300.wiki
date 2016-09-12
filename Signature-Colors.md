@@ -120,11 +120,9 @@ Your final entry should look like this:
   
 
 ### amanda   
-```
-  *#7A7A7A
-```
-  
+* #3434cb
 
+  
 ### michelle   
 ```
   *#5B5B5B
