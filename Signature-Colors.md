@@ -40,9 +40,9 @@ Your final entry should look like this:
   
 
 ### ryan  
-```
-  *#494949
-```
+
+  * #CC0000
+
   
 
 ### morgan  
