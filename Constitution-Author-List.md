@@ -39,7 +39,7 @@
 ---
 
 #### section title  
-* _url to your section_  
+* http://storm.usc.edu/~jamestgi/iml300/assignments/constitution.html  
 * author: Tucker  
 
 [[your Constitution text | tucker-constitution]]
