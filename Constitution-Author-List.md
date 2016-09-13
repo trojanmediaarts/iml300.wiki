@@ -54,8 +54,8 @@
 
 ---
 
-#### section title  
-* _url to your section_  
+#### Article 2 continued, Article 3  
+* http://storm.usc.edu/~lilyhoan/iml300/assignments/constitution.html 
 * author: Lily  
 
 [[your Constitution text | lily-constitution]]
