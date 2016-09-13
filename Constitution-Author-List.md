@@ -38,7 +38,7 @@
 
 ---
 
-#### section title  
+#### Article 2, Section 1 
 * http://storm.usc.edu/~jamestgi/iml300/assignments/constitution.html  
 * author: Tucker  
 
