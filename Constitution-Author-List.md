@@ -110,8 +110,8 @@
 
 ---
 
-#### section title  
-* _url to your section_  
+#### Amendment 15, 16, 17 
+* http://storm.usc.edu/~audeyshe/iml300/assignments/constitution.html 
 * author: Audey  
 
 [[your Constitution text | audey-constitution]]
