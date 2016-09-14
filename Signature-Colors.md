@@ -109,7 +109,7 @@ Your final entry should look like this:
 
 ### maya   
 
-  *  #669999
+  *  #808080
 
   
 
