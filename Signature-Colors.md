@@ -124,9 +124,7 @@ Your final entry should look like this:
 
   
 ### michelle   
-```
-  *#5B5B5B
-```
+* #fff000
 
 ### zoe   
   *#7EFFF4
