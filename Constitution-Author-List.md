@@ -118,7 +118,7 @@
 
 ---
 
-#### Amendment 18:1 
+#### Amendment 18 - 20
 * _url to your section_  
 * author: Maya  
 
