@@ -127,7 +127,7 @@
 ---
 
 #### section title  
-* _url to your section_  
+* http://storm.usc.edu/~mdvasque/iml300/assignments/constitution.html
 * author: Mark  
 
 [[your Constitution text | mark-constitution]]
