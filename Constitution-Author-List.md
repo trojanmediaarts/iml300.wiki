@@ -103,7 +103,7 @@
 ---
 
 #### section title  
-* _url to your section_  
+* http://storm.usc.edu/~matlosz/iml300/assignments/constitution.html
 * author: Alyssa  
 
 [[your Constitution text | alyssa-constitution]]
