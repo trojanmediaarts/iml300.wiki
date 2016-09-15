@@ -128,9 +128,9 @@ Your final entry should look like this:
   *#7EFFF4
 
 ### audey  
-```
+
   *#FF9900
-```
+
 ### lily
   *#008080
 ```
