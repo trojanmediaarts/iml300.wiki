@@ -87,7 +87,7 @@
 ---
 
 #### section title  
-* _url to your section_  
+* [section](http://storm.usc.edu/~amalamud/iml300/assignments/constitution.html)  
 * author: Alison  
 
 [[your Constitution text | alison-constitution]]
