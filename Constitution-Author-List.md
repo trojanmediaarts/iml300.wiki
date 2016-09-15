@@ -46,8 +46,8 @@
 
 ---
 
-#### section title  
-* _url to your section_  
+#### Article 2, Section 2 and 3 
+* http://storm.usc.edu/~paxtonha/assignments/week3.html 
 * author: Paxton  
 
 [[your Constitution text | paxton-constitution]]
