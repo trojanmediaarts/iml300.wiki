@@ -119,7 +119,7 @@
 ---
 
 #### Amendment 18 - 20
-* _url to your section_  
+* http://storm.usc.edu/~mtellez/iml300/assignments/constitution/index.html 
 * author: Maya  
 
 [[your Constitution text | maya-constitution]]
