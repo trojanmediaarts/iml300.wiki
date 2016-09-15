@@ -114,9 +114,8 @@ Your final entry should look like this:
   
 
 ### mark   
-```
-  *#787878
-```
+  *#AEFFF3
+
   
 
 ### amanda   
