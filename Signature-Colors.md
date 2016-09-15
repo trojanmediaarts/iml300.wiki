@@ -114,7 +114,7 @@ Your final entry should look like this:
   
 
 ### mark   
-  *#AEFFF3
+ * #AEFFF3
 
   
 
