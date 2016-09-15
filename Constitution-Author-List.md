@@ -79,7 +79,7 @@
 ---
 
 #### section title  
-* _url to your section_  
+* http://storm.usc.edu/~yang477/iml300/assignments/constitution.html 
 * author: Yang  
 
 [[your Constitution text | yang-constitution]]
