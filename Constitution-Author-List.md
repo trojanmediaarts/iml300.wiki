@@ -30,8 +30,8 @@
 
 ---
 
-#### section title  
-* _url to your section_  
+#### Article 1, Section 9 & 10  
+* _http://storm.usc.edu/~morganch/iml300/assignments/constitution.htm_  
 * author: Morgan  
 
 [[your Constitution text | morgan-constitution]]
