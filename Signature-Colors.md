@@ -47,7 +47,7 @@ Your final entry should look like this:
 
 ### morgan  
 ```
-  *#2F2F2F
+  * #000000
 ```
   
 
