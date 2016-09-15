@@ -6,8 +6,8 @@
 
 ---
 
-#### section title  
-* _url to your section_  
+#### Article 1, Sections 3 & 4  
+* _http://storm.usc.edu/~davisavi/iml300/assignments/constitution.html_  
 * author: Davis  
 
 [[your Constitution text | davis-constitution]]
