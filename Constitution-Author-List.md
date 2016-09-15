@@ -1,4 +1,4 @@
-#### section title  
+#### Article 1, Sections 1 & 2  
 * _http://storm.usc.edu/~bainsaar/iml300/assignments/constitution.html_  
 * author: Tatiana  
 
