@@ -5,6 +5,8 @@
 <li><a href="about.html">About</a></li>
 <li><a href="links.html">Links</a></li>
 <li><a href="index.html">Assignments</a></li>
+<li><a href="constitution.html">Constitution</a></li>
+<li><a href= "constitution.css"></a></li>
 
 </ul>
 <hr>
