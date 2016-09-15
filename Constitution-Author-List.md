@@ -22,7 +22,7 @@
 
 ---
 
-#### Article 1: Sections 7 & 8  
+#### Article 1, Sections 7 & 8  
 * _http://storm.usc.edu/~cenicola/iml300/assignments/constitution.html_  
 * author: Ryan  
 
