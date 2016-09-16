@@ -16,3 +16,7 @@
    3. [Continuous Text](http://webtypography.net/2.3.2)
    4. [**Composing with Size**](http://webtypography.net/3.1.1)
 
+## week 4
+* [CSS Selectors Reference](http://www.w3schools.com/cssref/css_selectors.asp)
+* [CSS Navbar Demo](http://www.w3schools.com/css/css_navbar.asp)
+* [Code Pen](http://codepen.io)
