@@ -27,6 +27,12 @@
 * [Resources](https://github.com/trojanmediaarts/iml300/wiki/Resources#week-3)
 
 
+*Week 4*
+* [[Week 4 Slides]]  
+* [[Assignment | Week 4 Assignment]]
+* [Resources](https://github.com/trojanmediaarts/iml300/wiki/Resources#week-4)
+
+
 
   
 
