@@ -24,8 +24,8 @@ Add color Field Div ( try to control the positioning...i.e. don’t just stick i
                Change y to get different results.)
         -->
 ```
-   3. Add text naming your signature color and why you selected it as your signature color (you can add this where ever you would like, about page, caption on the home page, separate html page...)
+3. Add text naming your signature color and why you selected it as your signature color (you can add this where ever you would like, about page, caption on the home page, separate html page...)
 
-   4. Use your color, or slight variation (saturation or brightness variation) as the color of another element on your page. 
+4. Use your color, or slight variation (saturation or brightness variation) as the color of another element on your page. 
 
 
