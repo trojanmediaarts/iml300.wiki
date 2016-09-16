@@ -20,3 +20,5 @@
 * [CSS Selectors Reference](http://www.w3schools.com/cssref/css_selectors.asp)
 * [CSS Navbar Demo](http://www.w3schools.com/css/css_navbar.asp)
 * [Code Pen](http://codepen.io)
+* [Google Fonts Getting Started](https://developers.google.com/fonts/docs/getting_started#overview)
+   * _we covered this briefly near the end of class_
