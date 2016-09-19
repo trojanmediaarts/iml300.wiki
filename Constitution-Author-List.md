@@ -143,7 +143,7 @@
 ---
 
 #### section title  
-* _url to your section_
+* http://storm.usc.edu/~whangmic/iml300/assignments/constitution.html
 * author: Michelle  
 
 [[your Constitution text | michelle-constitution]]
