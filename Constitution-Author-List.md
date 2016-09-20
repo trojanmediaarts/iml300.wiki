@@ -71,7 +71,7 @@
 ---
 
 #### section title  
-* _url to your section_  
+* http://storm.usc.edu/~janineki/iml300/assignments/constitution.html
 * author: Janine  
 
 [[your Constitution text | janine-constitution]]
