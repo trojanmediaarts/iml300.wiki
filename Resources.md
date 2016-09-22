@@ -22,3 +22,24 @@
 * [Code Pen](http://codepen.io)
 * [Google Fonts Getting Started](https://developers.google.com/fonts/docs/getting_started#overview)
    * _we covered this briefly near the end of class_
+
+
+### W3.CSS
+* [ W3.CSS Examples](http://www.w3schools.com/w3css/w3css_examples.asp)
+* [W3.CSS Case Study](http://www.w3schools.com/w3css/w3css_case.asp)  
+
+* [W3.CSS Templates](http://www.w3schools.com/w3css/w3css_templates.asp)  
+
+* [W3.CSS Reference](http://www.w3schools.com/w3css/w3css_references.asp)
+
+* [W3.CSS Themes]()
+
+
+* [Design School for Developers](https://webdesign.tutsplus.com/series/design-school-for-developers--webdesign-13793)  
+
+*[Elements of Typographic Style for the Web](http://webtypography.net/)  
+
+*[8 ways to improve typography in your designs](http://www.aisleone.net/2009/04/06/8-ways-to-improve-your-typography/)  
+
+* [Richard Rutter - Compose to a Vertical Rhythm ](https://24ways.org/2006/compose-to-a-vertical-rhythm)  
+
