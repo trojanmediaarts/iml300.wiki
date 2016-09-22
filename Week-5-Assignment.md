@@ -51,7 +51,7 @@ Find an example website for each of the following categories. For each of the ca
 
 You will place your description and the screenshot in the HTML template provided. 
 
-
+#### ~~1. Typography (done)~~
 #### 2. Layout
 
 Look through some of the links on web design from lecture today.
