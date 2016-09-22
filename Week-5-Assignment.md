@@ -41,7 +41,7 @@ Make sure that your website is as solid in terms of function and design as you c
 
 
 
-## 2.The Good, The Usable, ...  Part 2
+## 2. The Good, The Usable, ...  Part 2
 
 On our journey to learning the we are going to benchmark what is currently good, and not so good, on the web.  Over the course of the next several weeks you will be finding good and bad examples of websites using different criteria. You will post examples and short descriptions of your findings on your website.
 
