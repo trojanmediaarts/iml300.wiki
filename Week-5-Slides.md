@@ -60,7 +60,7 @@ Even if you do not study graphic and print design, but you can learn it in the c
 
 There are heaps of useful resources on the web for this.
 
-[Web Design Resources](https://www.github.com/trojanmediaarts/iml300/wiki/resources#week-5)
+[[Web Design Resources | Week 5 Resources]]
 
 ---
 
