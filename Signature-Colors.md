@@ -134,3 +134,6 @@ Your final entry should look like this:
 ### lily
   *#008080
 ```
+
+### janice
+  * #fce7ea
