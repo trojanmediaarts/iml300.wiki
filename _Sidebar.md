@@ -37,6 +37,8 @@
 * [[Assignment | Week 5 Assignment]]
 * [Resources](https://github.com/trojanmediaarts/iml300/wiki/Resources#week-5)
 
+*Week 6*
+* [[Assignment | Week 6 Assignment]]
 
 
   
