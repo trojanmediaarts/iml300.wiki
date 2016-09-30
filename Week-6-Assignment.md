@@ -9,7 +9,7 @@ View the following tutorials. Make sure that you complete any of the interactive
 3. [Complete Chapter - Variables](https://www.khanacademy.org/computing/computer-programming/programming/variables/p/intro-to-variables)  
 
 
-### 2. Flow Charts
+## 2. Flow Charts
 * [Read Flow Charts, section 2.1](http://philosophy.hku.hk/think/strategy/chart.php)
   * we are only concerned with the Oval, Parallelogram, Square, Diamond  and arrow symbols.
 
@@ -22,7 +22,7 @@ As I mentioned in class we are **not** doing formal / proper flow charts. This i
 
 Once you have read the short intro above then do the following:  
 
-### 3. My First Flow Chart
+## 3. My First Flow Chart
 
 * Write a flow chart for a program that will ask a user what year of school they are starting.  
   * If they respond 1 the program will output:
