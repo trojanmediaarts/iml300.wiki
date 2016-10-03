@@ -63,7 +63,7 @@
 ---
 
 #### section title  
-* _url to your section_  
+* http://storm.usc.edu/~ejoung/iml300/assignments/constitution.html  
 * author: Audrey  
 
 [[your Constitution text | audrey-constitution]]
