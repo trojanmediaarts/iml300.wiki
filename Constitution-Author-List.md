@@ -14,7 +14,7 @@
 
 ---
 
-#### section title  
+#### Article 1, Sections 5 & 6
 * _url to your section_  
 * author: Noelle  
 
