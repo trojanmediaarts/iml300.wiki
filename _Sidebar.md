@@ -40,6 +40,7 @@
 *Week 6*
 * [[Assignment | Week 6 Assignment]]
 
-
+*Week 7*
+* [[Week 7 Slides]]
   
 
