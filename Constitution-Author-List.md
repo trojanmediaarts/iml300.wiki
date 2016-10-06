@@ -15,7 +15,7 @@
 ---
 
 #### Article 1, Sections 5 & 6
-* _url to your section_  
+* _http://storm.usc.edu/~brimble/iml300/assignments/constitution_markup.html_  
 * author: Noelle  
 
 [[your Constitution text | noelle-constitution]]
