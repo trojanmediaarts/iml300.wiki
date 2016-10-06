@@ -22,6 +22,23 @@ IML 300 Reading and Writing the Web
 
 ---
 
+## Programming and Logic
+
+In order to turn the computer from being a very fast and sharp pencil into a machine that can "think" we have to learn to teach the computer how to think.  
+
+Thinking in programming is akin to learning logic.  So, our challenge is to learn the logic of what we want to accomplish and then impart this logic to the computer.
+
+---
+
+## Basics of Logic
+
+Predicates
+### AND
+
+
+
+---
+
 #  ```if else```
 
 ---
@@ -184,129 +201,3 @@ if( /* a boolean statement or expression */ ){
 * Symbol ( new )
 * Object
 
----
-
-## Arrays
-
-An ```Array``` is special type of object that is defined in the Javascript language.  
-
-An ```Array``` is a list.  
-
-What makes it special is that Javascript gives special language keywords (syntax) for doing useful and common tasks with arrays.
-
----
-
-## Array Example
-
-#### Let's make a grocery list
-
----
-
-## Eggplant Parmagiana
-#### Ingredients
-* eggplant
-* mozarella
-* tomatoes
-* garlic
-* panko
-* salt
-
----
-
-```javascript
-//this can and probably should go on 1 line. I am using  
-//multiple lines for presentation purposes only
-
-var list = { 'eggplant',
-'mozarella',
-'tomatoes',
-'garlic',
-'panko',
-'salt' };
-```
-
-how many items are on our list?
-
-``` javascript
-console.log(list.length)
-```
-
----
-
-how do we access items?
-
-```javascript
-console.log( list[0] ); // eggplant
-console.log( list[1] ); // mozarella
-console.log( list[5] ); // salt
-
-console.log( list[6] ); // ??? 
-
-```
-
-**lists start counting from 0!**  
-
-This means that if you have 10 items the last item can be found at index 9.  
-
-In general: a list of `n` items can be addressed with indices `0 to (n-1)`
-
----
-
-### Challenge
-
-using the loop patterns that we reviewed earlier:
-
-write code that will print out all of the items on our shopping list...
-
----
-
-### Ugh, how could we forget!
-
-#### Adding items to the list
-
-we need some herbs and spices for our dish.  
-
-how to add items to a list
-
-```javascript
-list.push('italian seasoning');
-list.push('salt');
-list.push('ketchup');
-
-console.log(list);
-```
-
----
-
-### Americans use too much ketchup
-
-#### Removing items from a list
-
-```javascript
-//this will remove the last item on the list
-list.pop();
-
-console.log(list);
-
-```
----
-
-### Object Functionality
-
-You have to read the Javascript documentation to learn all of the handy operations that the language provides to you.  
-
-Documentation for [Arrays](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push)  
-
-Documentation for [Strings](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)  
-
-Essentially what this tells you is how you can manipulate, access and control Arrays and Strings using Javascript.  
-
-Where it gets interesting is...
-
----
-
-### Document Object Functionality
-
-When you can start to use this strategy for controlling document content:
-
-Documentation for [HTML Document Objects](https://developer.mozilla.org/en-US/docs/Web/API/Document)
