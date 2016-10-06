@@ -4,32 +4,24 @@
 <!-- *page_number: false -->
 <!-- *template: invert -->
 
-IML 400 Creative Coding for the Web
+IML 300 Reading and Writing the Web
 ====
-## Arrays, DOM and CSS Shapes
-### Meeting 3:    09.08.16
+## Programming Logic 
+### Meeting 7:    10.06.16
 
 ---
 
 ## Agenda
 1. Lecture
 	* Review flow charts
-	* JS
-		* Conditionals
-		* Arrays		
-		* Built on JS objects
+        * Logic
+        * Arrays ??
 	* DOM
-
 ---
 
 ## Agenda
 2. Workshop
-	* Class landing page hack
-	* Sandbox development
-		* from console to script 
-	* Arrays example???
-	* Drawing with CSS + DOM Access
-
+     * Our first javascript 😈 
 
 ---
 
