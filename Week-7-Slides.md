@@ -16,7 +16,7 @@ IML 300 Reading and Writing the Web
 	* Review flow charts
         * Logic
         * Arrays ??
-	* DOM
+
 ---
 
 ## Agenda
