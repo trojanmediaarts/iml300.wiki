@@ -17,9 +17,6 @@ IML 300 Reading and Writing the Web
         * Logic
         * Arrays ??
 
----
-
-## Agenda
 2. Workshop
      * Our first javascript 😈 
 
