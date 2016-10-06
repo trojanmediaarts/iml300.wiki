@@ -13,9 +13,9 @@ IML 300 Reading and Writing the Web
 
 ## Agenda
 1. Lecture  
-        * Logic  
-	* Review flow charts  
-        * Looping  
+  * Logic  
+  * Review flow charts  
+  * Looping  
 
 2. Workshop
      * Our first javascript 😈 
