@@ -42,5 +42,5 @@
 
 *Week 7*
 * [[Week 7 Slides]]
-  
+* [[Assignment | Week 7 Assignment]]  
 
