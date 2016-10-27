@@ -52,5 +52,5 @@
 
 *Week 10*
 * [[Assignment | Week 10 Assignment]]
-* [[Assignment | Week 10 Reading]]
+* [[Resources | Week 10 Resources]]
 
