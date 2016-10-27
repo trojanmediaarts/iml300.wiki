@@ -1,6 +1,6 @@
 ### Week 9 Assignment
 
-Using the code that we reviewed in class and the template provided in the Git Repository, here. Complete the following challenge:
+Using the code that we reviewed in class and the template provided in the Git Repository, [here](https://github.com/trojanmediaarts/iml300/tree/master/week9/code/homework). Complete the following challenge:
 
 * choose 4 colors from your classmates favorite colors  
 * change the button names to display your classmate's name  
