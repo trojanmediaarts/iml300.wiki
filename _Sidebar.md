@@ -47,3 +47,10 @@
 *Week 8*
 * [[Assignment | Week 8 Assignment]]
 
+*Week 9*
+* [[Assignment | Week 9 Assignment]]
+
+*Week 10*
+* [[Assignment | Week 10 Assignment]]
+* [[Assignment | Week 10 Reading]]
+
