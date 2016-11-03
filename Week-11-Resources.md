@@ -1,8 +1,8 @@
-## Class Review
+# Class Review
 
 Following are a list of tools and resources that will be helpful on the final project.
 
-### W3 Data
+## W3 Data
 We have not talked about W3 Data in this class, but this can be a very helpful framework for organizing your site.  
 
 In particular look at the example for [HTML Include](http://www.w3schools.com/w3css/w3data_includes.asp)
@@ -12,8 +12,10 @@ If you have some html that you want to include on every page: header, banner, na
 
 [Example Code]()
 
-### W3 CSS
+## W3 CSS
 I highly encourage you to use W3 CSS for your styling. At a minimum using this framework will give you a responsive design ( content will scale as you resize the browser ). Beyond that the spacing (margins, paddings), font sizes and a host of other basic styling cues are set to functional minimums. You can always start with this styling and customize the parts that you want to change.  Here is a shortcut guide to get you started.
+
+The following links are extracted from the [W3 CSS Reference](http://www.w3schools.com/w3css/w3css_references.asp).  Look as the complete reference if you would like more details on other aspects of the W3 CSS framework.  
 
 0. Use the container tags as parents to other content:
    * [Container](http://www.w3schools.com/w3css/w3css_references.asp#container)  
