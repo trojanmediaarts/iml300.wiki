@@ -16,20 +16,20 @@ If you have some html that you want to include on every page: header, banner, na
 I highly encourage you to use W3 CSS for your styling. At a minimum using this framework will give you a responsive design ( content will scale as you resize the browser ). Beyond that the spacing (margins, paddings), font sizes and a host of other basic styling cues are set to functional minimums. You can always start with this styling and customize the parts that you want to change.  Here is a shortcut guide to get you started.
 
 0. Use the container tags as parents to other content:
-* [Container](http://www.w3schools.com/w3css/w3css_references.asp#container)  
+   * [Container](http://www.w3schools.com/w3css/w3css_references.asp#container)  
 
 1. Use these tags to do basic layout that will resize your content appropriately:  
-* [Responsive Classes](http://www.w3schools.com/w3css/w3css_references.asp#responsive)  
-* [Margins](http://www.w3schools.com/w3css/w3css_references.asp#margin)  
+  * [Responsive Classes](http://www.w3schools.com/w3css/w3css_references.asp#responsive)  
+  * [Margins](http://www.w3schools.com/w3css/w3css_references.asp#margin)  
 
 2. Use these classes to control fonts:
-* [Fonts](http://www.w3schools.com/w3css/w3css_references.asp#font)  
+  * [Fonts](http://www.w3schools.com/w3css/w3css_references.asp#font)  
 
 3. Navigation Elements:
-[Navigation](http://www.w3schools.com/w3css/w3css_references.asp#navigation)  
+  * [Navigation](http://www.w3schools.com/w3css/w3css_references.asp#navigation)  
 
 4. Colors:
-* [Background](http://www.w3schools.com/w3css/w3css_references.asp#backgroundcolor)  
-* [Text Color](http://www.w3schools.com/w3css/w3css_references.asp#textcolor)  
+  * [Background](http://www.w3schools.com/w3css/w3css_references.asp#backgroundcolor)  
+  * [Text Color](http://www.w3schools.com/w3css/w3css_references.asp#textcolor)  
 
 
