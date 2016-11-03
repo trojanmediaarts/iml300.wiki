@@ -56,3 +56,6 @@
 * [[Assignment | Week 10 Assignment]]
 * [[Resources | Week 10 Resources]]
 
+*Week 11*
+* [[Assignment | Week 11 Assignment]]
+* [[Class Review Resources | Week 11 Resources]]
