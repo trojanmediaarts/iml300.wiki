@@ -7,6 +7,8 @@
   
 **[Tools](https://github.com/trojanmediaarts/iml300/wiki/Syllabus#tools)**
 
+** [[Final Project]]**
+
 *Week 1*
 * [[Week 1 Notes]]  
 * [[Assignment | Week 1 Assignment]]
